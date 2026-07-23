@@ -1,0 +1,16 @@
+name: KuiklyLoadingView
+displayName: "KuiklyLoadingView 加载框组件"
+version: 1.0.0
+apiVersion: npm/v1
+platform: kuikly
+summary: "基于 KuiklyUI 的跨端加载框组件，支持全屏/局部加载与声明式 DSL"
+description: "KuiklyLoadingView 提供全屏遮罩与局部区域加载、show/hide 与超时关闭、声明式 Config DSL，以及 Theme/Slot 自定义与触摸拦截、显隐动画。支持 Android、iOS、鸿蒙。"
+team: "Kuikly"
+kotlin: 2.0.21
+kuiklyType: "Kuikly组件"
+kuiklyTarget:
+  - android
+  - iOS
+  - ohosNative
+owner:
+  - KuiklyAI
