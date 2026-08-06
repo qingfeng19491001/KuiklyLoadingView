@@ -2,6 +2,8 @@
 
 基于 KuiklyUI 的跨端加载框组件。支持全屏遮罩 / 局部区域加载、show/hide + 超时关闭、声明式 DSL，以及自定义样式、局部触摸拦截与显隐动画。
 
+<img width="352" height="764" alt="loadingView" src="https://github.com/user-attachments/assets/ae7bfdf8-f11d-440c-bff7-2b759fba25ab" />
+
 ## 接入指南
 
 ### 源码接入
