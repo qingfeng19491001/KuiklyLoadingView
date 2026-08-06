@@ -15,4 +15,4 @@
 - 全屏 Modal 与局部一致：仅 `animated=true` 时挂 opacity 动画
 - `LoadingController.updateMessage` 支持会话内更新提示文案（如倒计时）
 - Demo 在 `pageWillDestroy` 调用 `LoadingController.dispose()`
-- 精简 Demo 宿主：去掉 Chat 脚手架残留（Bridge/assets/`package.json`）；局部加载用 `gate.syncFrom`；工程 / Maven / 模块名对齐 `KuiklyLoadingView`
+- 精简 Demo 宿主：移除空 ShareModule、鸿蒙示例扩展、默认测试模板和未使用的 Android 依赖；保留 Router Toast 所需的跨端 Bridge

@@ -4,21 +4,52 @@
 
 ## 接入指南
 
-### 依赖
+### 源码接入
 
-在 `build.gradle.kts` 中添加 Maven 仓库与依赖：
+当前 Maven 产物尚未发布。将 `KuiklyLoadingView` 模块加入工程后，在使用方的
+`commonMain` 中添加项目依赖：
 
 ```kotlin
-repositories {
-    maven { url = uri("https://mirrors.tencent.com/nexus/repository/maven-tencent/") }
-}
-
-dependencies {
-    implementation("com.tencent.kuiklybase:KuiklyLoadingView:1.0.0-2.0.21")
+kotlin {
+    sourceSets {
+        val commonMain by getting {
+            dependencies {
+                implementation(project(":KuiklyLoadingView"))
+            }
+        }
+    }
 }
 ```
 
-**鸿蒙：**
+### Maven 接入（发布后）
+
+发布完成后，在 `settings.gradle.kts` 中添加与 KuiklyChatUI 一致的仓库：
+
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        maven {
+            url = uri("https://mirrors.tencent.com/nexus/repository/maven-tencent/")
+        }
+    }
+}
+```
+
+然后在 `commonMain` 中添加依赖：
+
+```kotlin
+kotlin {
+    sourceSets {
+        val commonMain by getting {
+            dependencies {
+                implementation("com.tencent.kuiklybase:KuiklyLoadingView:1.0.0-2.0.21")
+            }
+        }
+    }
+}
+```
+
+鸿蒙构建使用：
 
 ```kotlin
 implementation("com.tencent.kuiklybase:KuiklyLoadingView:1.0.0-2.0.21-KBA-010")

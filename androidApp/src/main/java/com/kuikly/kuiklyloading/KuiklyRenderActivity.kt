@@ -21,7 +21,6 @@ import com.kuikly.kuiklyloading.adapter.KRRouterAdapter
 import com.kuikly.kuiklyloading.adapter.KRThreadAdapter
 import com.kuikly.kuiklyloading.adapter.KRUncaughtExceptionHandlerAdapter
 import com.kuikly.kuiklyloading.module.KRBridgeModule
-import com.kuikly.kuiklyloading.module.KRShareModule
 import org.json.JSONObject
 
 class KuiklyRenderActivity : AppCompatActivity(), KuiklyRenderViewBaseDelegatorDelegate {
@@ -73,9 +72,6 @@ class KuiklyRenderActivity : AppCompatActivity(), KuiklyRenderViewBaseDelegatorD
         with(kuiklyRenderExport) {
             moduleExport(KRBridgeModule.MODULE_NAME) {
                 KRBridgeModule()
-            }
-            moduleExport(KRShareModule.MODULE_NAME) {
-                KRShareModule()
             }
         }
     }
